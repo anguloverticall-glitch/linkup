@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101010">
+  <title>LinkUp — Sua identidade em um só link</title>
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: #101010;
+      color: white;
+      font-family: Arial, sans-serif;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      padding: 24px;
+    }
+
+    main { max-width: 520px; }
+
+    h1 {
+      font-size: 48px;
+      letter-spacing: 3px;
+    }
+
+    h1 span { color: #999; }
+
+    p {
+      color: #bbb;
+      line-height: 1.7;
+    }
+
+    a {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 16px 28px;
+      background: white;
+      color: #111;
+      border-radius: 12px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>LINKUP<span>.</span></h1>
+    <h2>Sua identidade em um só link.</h2>
+    <p>
+      Crie seu cartão digital gratuitamente
+      e conecte todas as suas redes sociais
+      em um só lugar.
+    </p>
+    <a href="#">Em breve: crie sua página</a>
+    <p>100% gratuito • Sem anúncios • Aberto para todos</p>
+  </main>
+</body>
+</html>

@@ -5,9 +5,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#101010">
+
   <title>LinkUp — Sua identidade em um só link</title>
+
   <style>
-    * { box-sizing: border-box; }
+    * {
+      box-sizing: border-box;
+    }
 
     body {
       margin: 0;
@@ -21,14 +25,19 @@
       padding: 24px;
     }
 
-    main { max-width: 520px; }
+    main {
+      max-width: 520px;
+      width: 100%;
+    }
 
     h1 {
       font-size: 48px;
       letter-spacing: 3px;
     }
 
-    h1 span { color: #999; }
+    h1 span {
+      color: #999;
+    }
 
     p {
       color: #bbb;
@@ -47,17 +56,44 @@
     }
   </style>
 </head>
+
 <body>
+
   <main>
     <h1>LINKUP<span>.</span></h1>
+
     <h2>Sua identidade em um só link.</h2>
+
     <p>
       Crie seu cartão digital gratuitamente
       e conecte todas as suas redes sociais
       em um só lugar.
     </p>
+
     <a href="#">Em breve: crie sua página</a>
-    <p>100% gratuito • Sem anúncios • Aberto para todos</p>
+
+    <p>
+      100% gratuito • Sem anúncios • Aberto para todos
+    </p>
   </main>
+
+  <!-- SUPABASE -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+  <script>
+    const SUPABASE_URL =
+      "https://ptjmdrfevdcfbdtwbpqr.supabase.co";
+
+    const SUPABASE_KEY =
+      "sb_publishable_04q-YGg4o9x36admVPrRyg__kHbFeS4";
+
+    const linkupSupabase = window.supabase.createClient(
+      SUPABASE_URL,
+      SUPABASE_KEY
+    );
+
+    console.log("LinkUp conectado ao Supabase!");
+  </script>
+
 </body>
 </html>
